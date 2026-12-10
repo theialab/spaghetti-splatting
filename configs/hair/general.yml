@@ -1,0 +1,6 @@
+# General reconstruction of a hair scene for its guide strands; train_hair.py gives --src and --dst.
+scene_type: blender
+mcmc_cap_max: 500000
+mcmc_noise_scale: 0.0
+seed: 1
+synthetic_start_box: camera

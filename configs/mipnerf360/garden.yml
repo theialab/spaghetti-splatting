@@ -1,0 +1,14 @@
+# Mip-NeRF 360 garden: the scene folder is data/mipnerf360/garden; give --dst.
+src: data/mipnerf360/garden
+colmap_dir: data/mipnerf360/garden
+scene_type: outdoors
+images: images_4
+iterations: 20000
+mcmc_end: 15000
+geo_freeze_start: 17001
+mcmc_cap_max: 5000000
+polyline_merge_start: 15000
+floater_band: 0.02
+freeze_prune_peak_alpha: 0.02
+freeze_prune_near_camera: 0.1
+prune_iteration: 15000

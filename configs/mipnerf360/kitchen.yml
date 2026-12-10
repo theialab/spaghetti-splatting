@@ -1,0 +1,9 @@
+# Mip-NeRF 360 kitchen: the scene folder is data/mipnerf360/kitchen; give --dst.
+src: data/mipnerf360/kitchen
+colmap_dir: data/mipnerf360/kitchen
+scene_type: indoors
+images: images_2
+floater_band: 0.02
+freeze_prune_peak_alpha: 0.02
+freeze_prune_near_camera: 0.1
+prune_iteration: 25000

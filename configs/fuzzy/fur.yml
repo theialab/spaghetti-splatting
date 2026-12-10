@@ -1,0 +1,10 @@
+# Fuzzy fur: the scene folder is data/fuzzy/fur; give --dst.
+src: data/fuzzy/fur
+colmap_dir: data/fuzzy/fur
+scene_type: fuzzy
+images: images_4_masked
+noloss_masks: calibration_exclude_masks
+mcmc_cap_max: 500000
+mcmc_noise_scale: 0.0
+mcmc_dead_width: 0.0001
+lr_seg_len: 0.0025
